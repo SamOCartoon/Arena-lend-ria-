@@ -1,5 +1,5 @@
 // Guarda o jogo no aparelho para funcionar sem internet.
-const CACHE = 'arena-lendaria-v41';
+const CACHE = 'arena-lendaria-v43';
 const FILES = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './maskable-512.png', './apple-touch-icon.png', './favicon.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));

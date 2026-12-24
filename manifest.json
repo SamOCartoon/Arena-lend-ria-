@@ -1,17 +1,22 @@
 {
+  "id": "./",
   "name": "Arena Lendária",
   "short_name": "Arena Lendária",
-  "description": "Torneio de luta com 24 lutadores, carreira, boxe, sumô, futebol, justa, tiro, queda de braço, esgrima, cabo de guerra e tapa na cara, mais o modo aventura Volta ao Mundo.",
+  "description": "Jogo de luta criado por SamOCartoon Creative: 24 lutadores e 10 chefões, torneio, carreira, Até o Último, Torneio 3×3, Volta ao Mundo e modos de boxe, sumô, futebol, justa, tiro, queda de braço, esgrima, cabo de guerra e tapa na cara.",
   "lang": "pt-BR",
+  "dir": "ltr",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
   "background_color": "#120c1c",
   "theme_color": "#120c1c",
+  "categories": ["games", "entertainment"],
+  "prefer_related_applications": false,
   "icons": [
-    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
-    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
     {"src": "maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
   ]
 }
